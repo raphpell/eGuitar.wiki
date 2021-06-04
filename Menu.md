@@ -9,4 +9,3 @@ Au menu :
 * Affichage du nom des notes
 * Affichage de l'octave des notes
 * Affichage des renversements dans les résultats
-et affichage du menu.
